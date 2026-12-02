@@ -1,11 +1,12 @@
 (function () {
   window.AnchorFaithMediaCache = {
-  "lastUpdated": "2026-11-27T00:58:04.648Z",
+  "lastUpdated": "2026-12-02T18:21:05.237Z",
   "source": "youtube-rss-spotify-generated",
   "version": "1.1",
   "data": {
     "playlists": {
       "UU5k7VFwx3xZkBdGNWEDqMlQ": "Latest Sermons",
+      "PLcSH72MREfco": "Shorts",
       "PLE8hfdRd0QGs": "Speaker | P. Elissa Glisson",
       "PLbWBXABSizbQ": "Series | Produce Market",
       "PLErPMTcXnvww": "Topic | Discipline",
@@ -77,20 +78,28 @@
         "thumbnailUrl": "https://yt3.ggpht.com/akBjcwO-AfI9lt5yzlDLSvxYg2oOIwzxFWN54G4A4CKecPwAnOAASrN7SbTNy3BdrCLIuh3W=s800-c-k-c0x00ffffff-no-rj",
         "isLatestShelf": true
       },
+      "PLcSH72MREfco": {
+        "id": "PLcSH72MREfco",
+        "title": "Shorts",
+        "description": "",
+        "thumbnailUrl": "https://i.ytimg.com/vi/_JMQCJCthQA/maxresdefault.jpg",
+        "itemCount": 1,
+        "publishedAt": "2026-11-30T20:57:15.892699196Z"
+      },
       "PLE8hfdRd0QGs": {
         "id": "PLE8hfdRd0QGs",
         "title": "Speaker | P. Elissa Glisson",
         "description": "",
         "thumbnailUrl": "https://i.ytimg.com/vi/WwZwpBPhUkU/maxresdefault.jpg",
         "itemCount": 1,
-        "publishedAt": "2026-11-23T17:03:19.941888383Z"
+        "publishedAt": "2026-11-23T17:03:19.941888Z"
       },
       "PLbWBXABSizbQ": {
         "id": "PLbWBXABSizbQ",
         "title": "Series | Produce Market",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/WwZwpBPhUkU/maxresdefault.jpg",
-        "itemCount": 4,
+        "thumbnailUrl": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
+        "itemCount": 6,
         "publishedAt": "2026-11-03T21:12:58.736366035Z"
       },
       "PLErPMTcXnvww": {
@@ -225,8 +234,8 @@
         "id": "PLMBRtLWv06Ag",
         "title": "Speaker | Ap. Earl Glisson",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/5W7yah3eOcs/maxresdefault.jpg",
-        "itemCount": 317,
+        "thumbnailUrl": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
+        "itemCount": 319,
         "publishedAt": "2026-07-06T13:40:39.553767Z"
       },
       "PLfxtsIJSYTIc": {
@@ -569,8 +578,8 @@
         "id": "PL_b7G2GPm-jAEImVbxURY3m2XBeuxYv_3",
         "title": "Latest Sermons",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/WwZwpBPhUkU/maxresdefault.jpg",
-        "itemCount": 431,
+        "thumbnailUrl": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
+        "itemCount": 433,
         "publishedAt": "2019-03-06T15:36:23.175978Z"
       }
     },
@@ -586,6 +595,15 @@
         "isLatestShelf": true
       },
       {
+        "id": "youtube-PLcSH72MREfco",
+        "title": "Shorts",
+        "subtitle": "",
+        "description": "",
+        "thumbnailUrl": "https://i.ytimg.com/vi/_JMQCJCthQA/maxresdefault.jpg",
+        "mediaType": "video",
+        "playlistId": "PLcSH72MREfco"
+      },
+      {
         "id": "youtube-PLE8hfdRd0QGs",
         "title": "Speaker | P. Elissa Glisson",
         "subtitle": "",
@@ -599,7 +617,7 @@
         "title": "Series | Produce Market",
         "subtitle": "",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/WwZwpBPhUkU/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
         "mediaType": "video",
         "playlistId": "PLbWBXABSizbQ"
       },
@@ -765,7 +783,7 @@
         "title": "Speaker | Ap. Earl Glisson",
         "subtitle": "",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/5W7yah3eOcs/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
         "mediaType": "video",
         "playlistId": "PLMBRtLWv06Ag"
       },
@@ -1152,12 +1170,89 @@
         "title": "Latest Sermons",
         "subtitle": "",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/WwZwpBPhUkU/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
         "mediaType": "video",
         "playlistId": "PL_b7G2GPm-jAEImVbxURY3m2XBeuxYv_3"
       }
     ],
     "latestSermons": [
+      {
+        "id": "YbTnpGkYH4w",
+        "mediaType": "video",
+        "rawTitle": "Kindness | Produce Market | Ap. Earl Glisson",
+        "mainTitle": "Kindness",
+        "subtitle": "Produce Market",
+        "minister": "Ap. Earl Glisson",
+        "canonicalSpeaker": "Ap. Earl Glisson",
+        "speaker": "Ap. Earl Glisson",
+        "title": "Kindness",
+        "date": "December 2, 2026",
+        "publishedAt": "2026-12-02T01:08:11Z",
+        "duration": "59:21",
+        "description": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "summaryDescription": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "youtubeDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "youtubeVideoId": "YbTnpGkYH4w",
+        "youtubeId": "YbTnpGkYH4w",
+        "thumbnail": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
+        "heroImage": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/YbTnpGkYH4w?rel=0",
+        "externalUrl": "https://www.youtube.com/watch?v=YbTnpGkYH4w",
+        "externalActionLabel": "Play on YouTube",
+        "playlistIds": [
+          "UU5k7VFwx3xZkBdGNWEDqMlQ",
+          "PLbWBXABSizbQ",
+          "PLMBRtLWv06Ag",
+          "PL_b7G2GPm-jAEImVbxURY3m2XBeuxYv_3"
+        ],
+        "tags": [
+          "Latest Sermons",
+          "Series | Produce Market",
+          "Speaker | Ap. Earl Glisson"
+        ],
+        "playlistTitle": "Latest Sermons",
+        "featured": true
+      },
+      {
+        "id": "_JMQCJCthQA",
+        "mediaType": "video",
+        "rawTitle": "Our faith must be FULL if we are to remain FAITHFUL to God...",
+        "mainTitle": "Our faith must be FULL if we are to remain FAITHFUL to God...",
+        "subtitle": "",
+        "minister": "",
+        "canonicalSpeaker": null,
+        "speaker": null,
+        "title": "Our faith must be FULL if we are to remain FAITHFUL to God...",
+        "date": "December 1, 2026",
+        "publishedAt": "2026-12-01T13:00:32Z",
+        "duration": "0:43",
+        "description": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "summaryDescription": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "youtubeDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "youtubeVideoId": "_JMQCJCthQA",
+        "youtubeId": "_JMQCJCthQA",
+        "thumbnail": "https://i.ytimg.com/vi/_JMQCJCthQA/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/_JMQCJCthQA/maxresdefault.jpg",
+        "heroImage": "https://i.ytimg.com/vi/_JMQCJCthQA/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/_JMQCJCthQA?rel=0",
+        "externalUrl": "https://www.youtube.com/watch?v=_JMQCJCthQA",
+        "externalActionLabel": "Play on YouTube",
+        "playlistIds": [
+          "UU5k7VFwx3xZkBdGNWEDqMlQ",
+          "PLcSH72MREfco"
+        ],
+        "tags": [
+          "Latest Sermons",
+          "Shorts"
+        ],
+        "playlistTitle": "Latest Sermons",
+        "featured": false
+      },
       {
         "id": "WwZwpBPhUkU",
         "mediaType": "video",
@@ -1196,7 +1291,7 @@
           "Series | Produce Market"
         ],
         "playlistTitle": "Latest Sermons",
-        "featured": true
+        "featured": false
       },
       {
         "id": "Zk1VuV4DXzY",
@@ -18961,8 +19056,9 @@
         "playlistId": "PLbWBXABSizbQ",
         "rawCollectionTitle": "Series | Produce Market",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/WwZwpBPhUkU/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
         "itemIds": [
+          "YbTnpGkYH4w",
           "WwZwpBPhUkU",
           "Zk1VuV4DXzY",
           "mqxh5zWGoPM",
@@ -19014,10 +19110,11 @@
         "playlistId": "PLMBRtLWv06Ag",
         "rawCollectionTitle": "Speaker | Ap. Earl Glisson",
         "priority": 100,
-        "newestVideoPublishedAt": "2026-11-03T23:30:01Z",
+        "newestVideoPublishedAt": "2026-12-02T01:08:11Z",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/5W7yah3eOcs/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
         "itemIds": [
+          "YbTnpGkYH4w",
           "5W7yah3eOcs",
           "Ym5rd0izRDg",
           "J_ill2x8Dg0",
@@ -20322,8 +20419,9 @@
           "playlistId": "PLbWBXABSizbQ",
           "rawCollectionTitle": "Series | Produce Market",
           "description": "",
-          "thumbnailUrl": "https://i.ytimg.com/vi/WwZwpBPhUkU/maxresdefault.jpg",
+          "thumbnailUrl": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
           "itemIds": [
+            "YbTnpGkYH4w",
             "WwZwpBPhUkU",
             "Zk1VuV4DXzY",
             "mqxh5zWGoPM",
@@ -20375,10 +20473,11 @@
           "playlistId": "PLMBRtLWv06Ag",
           "rawCollectionTitle": "Speaker | Ap. Earl Glisson",
           "priority": 100,
-          "newestVideoPublishedAt": "2026-11-03T23:30:01Z",
+          "newestVideoPublishedAt": "2026-12-02T01:08:11Z",
           "description": "",
-          "thumbnailUrl": "https://i.ytimg.com/vi/5W7yah3eOcs/maxresdefault.jpg",
+          "thumbnailUrl": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
           "itemIds": [
+            "YbTnpGkYH4w",
             "5W7yah3eOcs",
             "Ym5rd0izRDg",
             "J_ill2x8Dg0",
@@ -21032,6 +21131,83 @@
     ],
     "sermons": [
       {
+        "id": "YbTnpGkYH4w",
+        "mediaType": "video",
+        "rawTitle": "Kindness | Produce Market | Ap. Earl Glisson",
+        "mainTitle": "Kindness",
+        "subtitle": "Produce Market",
+        "minister": "Ap. Earl Glisson",
+        "canonicalSpeaker": "Ap. Earl Glisson",
+        "speaker": "Ap. Earl Glisson",
+        "title": "Kindness",
+        "date": "December 2, 2026",
+        "publishedAt": "2026-12-02T01:08:11Z",
+        "duration": "59:21",
+        "description": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "summaryDescription": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "youtubeDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "youtubeVideoId": "YbTnpGkYH4w",
+        "youtubeId": "YbTnpGkYH4w",
+        "thumbnail": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
+        "heroImage": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/YbTnpGkYH4w?rel=0",
+        "externalUrl": "https://www.youtube.com/watch?v=YbTnpGkYH4w",
+        "externalActionLabel": "Play on YouTube",
+        "playlistIds": [
+          "UU5k7VFwx3xZkBdGNWEDqMlQ",
+          "PLbWBXABSizbQ",
+          "PLMBRtLWv06Ag",
+          "PL_b7G2GPm-jAEImVbxURY3m2XBeuxYv_3"
+        ],
+        "tags": [
+          "Latest Sermons",
+          "Series | Produce Market",
+          "Speaker | Ap. Earl Glisson"
+        ],
+        "playlistTitle": "Latest Sermons",
+        "featured": true
+      },
+      {
+        "id": "_JMQCJCthQA",
+        "mediaType": "video",
+        "rawTitle": "Our faith must be FULL if we are to remain FAITHFUL to God...",
+        "mainTitle": "Our faith must be FULL if we are to remain FAITHFUL to God...",
+        "subtitle": "",
+        "minister": "",
+        "canonicalSpeaker": null,
+        "speaker": null,
+        "title": "Our faith must be FULL if we are to remain FAITHFUL to God...",
+        "date": "December 1, 2026",
+        "publishedAt": "2026-12-01T13:00:32Z",
+        "duration": "0:43",
+        "description": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "summaryDescription": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "youtubeDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "youtubeVideoId": "_JMQCJCthQA",
+        "youtubeId": "_JMQCJCthQA",
+        "thumbnail": "https://i.ytimg.com/vi/_JMQCJCthQA/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/_JMQCJCthQA/maxresdefault.jpg",
+        "heroImage": "https://i.ytimg.com/vi/_JMQCJCthQA/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/_JMQCJCthQA?rel=0",
+        "externalUrl": "https://www.youtube.com/watch?v=_JMQCJCthQA",
+        "externalActionLabel": "Play on YouTube",
+        "playlistIds": [
+          "UU5k7VFwx3xZkBdGNWEDqMlQ",
+          "PLcSH72MREfco"
+        ],
+        "tags": [
+          "Latest Sermons",
+          "Shorts"
+        ],
+        "playlistTitle": "Latest Sermons",
+        "featured": false
+      },
+      {
         "id": "WwZwpBPhUkU",
         "mediaType": "video",
         "rawTitle": "Goodness | Produce Market | P. Elissa Glisson",
@@ -21069,7 +21245,7 @@
           "Series | Produce Market"
         ],
         "playlistTitle": "Latest Sermons",
-        "featured": true
+        "featured": false
       },
       {
         "id": "Zk1VuV4DXzY",
@@ -37928,6 +38104,94 @@
       }
     ],
     "audioEpisodes": [
+      {
+        "id": "anchor-faith-church-podcast-a2a352f6-20c1-4078-b4e4-e9f716c33751",
+        "mediaType": "audio",
+        "title": "Kindness | Produce Market | Ap. Earl Glisson",
+        "mainTitle": "Kindness | Produce Market | Ap. Earl Glisson",
+        "host": "Anchor Faith Church Podcast",
+        "minister": "Anchor Faith Church Podcast",
+        "date": "December 1, 2026",
+        "publishedAt": "Tue, 01 Dec 2026 23:30:00 GMT",
+        "duration": "59:20",
+        "description": "Stay Connected With Us\nWebsite: anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: anchorfaith.com\n\nAnchor Faith Church Facebook: www.facebook.com/anchorfaith\n\nAnchor Faith Church Instagram: www.instagram.com/anchorfaith\n\nPastor Earl Glisson Facebook: www.facebook.com/earlwglisson\n\nPastor Earl Glisson Instagram: www.instagram.com/earlglisson",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: anchorfaith.com\n\nAnchor Faith Church Facebook: www.facebook.com/anchorfaith\n\nAnchor Faith Church Instagram: www.instagram.com/anchorfaith\n\nPastor Earl Glisson Facebook: www.facebook.com/earlwglisson\n\nPastor Earl Glisson Instagram: www.instagram.com/earlglisson",
+        "summaryDescription": "Stay Connected With Us\nWebsite: anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rssGuid": "a2a352f6-20c1-4078-b4e4-e9f716c33751",
+        "guid": "a2a352f6-20c1-4078-b4e4-e9f716c33751",
+        "enclosureUrl": "https://anchor.fm/s/128ece40/podcast/play/130401039/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Fb99a26d4-bcf5-500b-305f-8ba04dc9b5d3.mp3",
+        "thumbnail": "https://i.scdn.co/image/ab6765630000ba8a173193a34f0f7d0b32ccc1ff",
+        "artworkUrl": "https://i.scdn.co/image/ab6765630000ba8a173193a34f0f7d0b32ccc1ff",
+        "episodeArtworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/3013488/3013488-1796067220032-f5a6d35431c5c.jpg",
+        "podcastArtworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/3013488/3013488-1782995684800-84c230b79db71.jpg",
+        "sourceUrl": "https://anchor.fm/s/128ece40/podcast/rss",
+        "audioUrl": "https://anchor.fm/s/128ece40/podcast/play/130401039/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Fb99a26d4-bcf5-500b-305f-8ba04dc9b5d3.mp3",
+        "externalUrl": "https://open.spotify.com/episode/6Dy7swvRsvsTpkh0NRp2hY",
+        "spotifyEpisodeId": "6Dy7swvRsvsTpkh0NRp2hY",
+        "spotifyEpisodeUrl": "https://open.spotify.com/episode/6Dy7swvRsvsTpkh0NRp2hY",
+        "spotifyUrl": "https://open.spotify.com/episode/6Dy7swvRsvsTpkh0NRp2hY",
+        "spotifyShowId": "7sMWiLwUHPAqHyxYBQp7Qx",
+        "showSpotifyUrl": "https://open.spotify.com/show/7sMWiLwUHPAqHyxYBQp7Qx",
+        "podcastId": "anchor-faith-church-podcast",
+        "podcastName": "Anchor Faith Church Podcast",
+        "tags": [
+          "Podcast",
+          "Anchor Faith Church Podcast"
+        ],
+        "localPodcastArtworkUrl": "./assets/podcast-artwork/anchor-faith-church.jpg",
+        "localPodcastArtworkWidth": 512,
+        "localPodcastArtworkHeight": 512,
+        "localPodcastArtworkType": "image/jpeg",
+        "spotifyMatchMethod": "exact-title",
+        "spotifyArtworkUrl": "https://i.scdn.co/image/ab6765630000ba8a173193a34f0f7d0b32ccc1ff",
+        "spotifyArtworkWidth": 640,
+        "spotifyArtworkHeight": 640
+      },
+      {
+        "id": "anchor-faith-church-podcast-447ae547-33d1-47ad-9c22-da1e655653a9",
+        "mediaType": "audio",
+        "title": "Always Remember | Give Thanks to the King | Ap. Earl Glisson",
+        "mainTitle": "Always Remember | Give Thanks to the King | Ap. Earl Glisson",
+        "host": "Anchor Faith Church Podcast",
+        "minister": "Anchor Faith Church Podcast",
+        "date": "November 30, 2026",
+        "publishedAt": "Mon, 30 Nov 2026 23:30:00 GMT",
+        "duration": "43:41",
+        "description": "Stay Connected With Us\nWebsite: anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: anchorfaith.com\n\nAnchor Faith Church Facebook: www.facebook.com/anchorfaith\n\nAnchor Faith Church Instagram: www.instagram.com/anchorfaith\n\nPastor Earl Glisson Facebook: www.facebook.com/earlwglisson\n\nPastor Earl Glisson Instagram: www.instagram.com/earlglisson",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: anchorfaith.com\n\nAnchor Faith Church Facebook: www.facebook.com/anchorfaith\n\nAnchor Faith Church Instagram: www.instagram.com/anchorfaith\n\nPastor Earl Glisson Facebook: www.facebook.com/earlwglisson\n\nPastor Earl Glisson Instagram: www.instagram.com/earlglisson",
+        "summaryDescription": "Stay Connected With Us\nWebsite: anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rssGuid": "447ae547-33d1-47ad-9c22-da1e655653a9",
+        "guid": "447ae547-33d1-47ad-9c22-da1e655653a9",
+        "enclosureUrl": "https://anchor.fm/s/128ece40/podcast/play/130400672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Fa6ad1a7b-ce74-2b18-88ae-f4320d8540d9.mp3",
+        "thumbnail": "https://i.scdn.co/image/ab6765630000ba8a0310ace09a9f78ef78812fb9",
+        "artworkUrl": "https://i.scdn.co/image/ab6765630000ba8a0310ace09a9f78ef78812fb9",
+        "episodeArtworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/3013488/3013488-1796067030000-825252d9f55f5.jpg",
+        "podcastArtworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/3013488/3013488-1782995684800-84c230b79db71.jpg",
+        "sourceUrl": "https://anchor.fm/s/128ece40/podcast/rss",
+        "audioUrl": "https://anchor.fm/s/128ece40/podcast/play/130400672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Fa6ad1a7b-ce74-2b18-88ae-f4320d8540d9.mp3",
+        "externalUrl": "https://open.spotify.com/episode/7I1ujTbMFbu3dY0ZRiCOQq",
+        "spotifyEpisodeId": "7I1ujTbMFbu3dY0ZRiCOQq",
+        "spotifyEpisodeUrl": "https://open.spotify.com/episode/7I1ujTbMFbu3dY0ZRiCOQq",
+        "spotifyUrl": "https://open.spotify.com/episode/7I1ujTbMFbu3dY0ZRiCOQq",
+        "spotifyShowId": "7sMWiLwUHPAqHyxYBQp7Qx",
+        "showSpotifyUrl": "https://open.spotify.com/show/7sMWiLwUHPAqHyxYBQp7Qx",
+        "podcastId": "anchor-faith-church-podcast",
+        "podcastName": "Anchor Faith Church Podcast",
+        "tags": [
+          "Podcast",
+          "Anchor Faith Church Podcast"
+        ],
+        "localPodcastArtworkUrl": "./assets/podcast-artwork/anchor-faith-church.jpg",
+        "localPodcastArtworkWidth": 512,
+        "localPodcastArtworkHeight": 512,
+        "localPodcastArtworkType": "image/jpeg",
+        "spotifyMatchMethod": "exact-title",
+        "spotifyArtworkUrl": "https://i.scdn.co/image/ab6765630000ba8a0310ace09a9f78ef78812fb9",
+        "spotifyArtworkWidth": 640,
+        "spotifyArtworkHeight": 640
+      },
       {
         "id": "anchor-faith-church-podcast-49695857-1e1e-4863-bd00-7c3def0f7c33",
         "mediaType": "audio",
