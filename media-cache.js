@@ -1,6 +1,6 @@
 (function () {
   window.AnchorFaithMediaCache = {
-  "lastUpdated": "2026-12-04T09:07:50.713Z",
+  "lastUpdated": "2026-12-08T05:34:10.691Z",
   "source": "youtube-rss-spotify-generated",
   "version": "1.1",
   "data": {
@@ -82,8 +82,8 @@
         "id": "PLcSH72MREfco",
         "title": "Shorts",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/_JMQCJCthQA/maxresdefault.jpg",
-        "itemCount": 2,
+        "thumbnailUrl": "https://i.ytimg.com/vi/D8KhePgDwFw/maxresdefault.jpg",
+        "itemCount": 5,
         "publishedAt": "2026-11-30T20:57:15.892699196Z"
       },
       "PLE8hfdRd0QGs": {
@@ -100,7 +100,7 @@
         "description": "",
         "thumbnailUrl": "https://i.ytimg.com/vi/YbTnpGkYH4w/maxresdefault.jpg",
         "itemCount": 6,
-        "publishedAt": "2026-11-03T21:12:58.736366035Z"
+        "publishedAt": "2026-11-03T21:12:58.736366Z"
       },
       "PLErPMTcXnvww": {
         "id": "PLErPMTcXnvww",
@@ -132,7 +132,7 @@
         "description": "",
         "thumbnailUrl": "https://i.ytimg.com/vi/eT8pzFHQNH8/maxresdefault.jpg",
         "itemCount": 11,
-        "publishedAt": "2026-07-09T15:57:23.163822352Z"
+        "publishedAt": "2026-07-09T15:57:23.163822Z"
       },
       "PLMesUQi7xS1s": {
         "id": "PLMesUQi7xS1s",
@@ -599,7 +599,7 @@
         "title": "Shorts",
         "subtitle": "",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/_JMQCJCthQA/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/D8KhePgDwFw/maxresdefault.jpg",
         "mediaType": "video",
         "playlistId": "PLcSH72MREfco"
       },
@@ -1177,6 +1177,80 @@
     ],
     "latestSermons": [
       {
+        "id": "-5Nk9BhCuc0",
+        "mediaType": "video",
+        "rawTitle": "Church isn't Church without The Church!",
+        "mainTitle": "Church isn't Church without The Church!",
+        "subtitle": "",
+        "minister": "",
+        "canonicalSpeaker": null,
+        "speaker": null,
+        "title": "Church isn't Church without The Church!",
+        "date": "December 7, 2026",
+        "publishedAt": "2026-12-07T16:08:59Z",
+        "duration": "0:27",
+        "description": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "summaryDescription": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "youtubeDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "youtubeVideoId": "-5Nk9BhCuc0",
+        "youtubeId": "-5Nk9BhCuc0",
+        "thumbnail": "https://i.ytimg.com/vi/-5Nk9BhCuc0/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-5Nk9BhCuc0/maxresdefault.jpg",
+        "heroImage": "https://i.ytimg.com/vi/-5Nk9BhCuc0/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/-5Nk9BhCuc0?rel=0",
+        "externalUrl": "https://www.youtube.com/watch?v=-5Nk9BhCuc0",
+        "externalActionLabel": "Play on YouTube",
+        "playlistIds": [
+          "UU5k7VFwx3xZkBdGNWEDqMlQ",
+          "PLcSH72MREfco"
+        ],
+        "tags": [
+          "Latest Sermons",
+          "Shorts"
+        ],
+        "playlistTitle": "Latest Sermons",
+        "featured": true
+      },
+      {
+        "id": "D8KhePgDwFw",
+        "mediaType": "video",
+        "rawTitle": "Some people have a favorite coffee shop... we have a church!",
+        "mainTitle": "Some people have a favorite coffee shop... we have a church!",
+        "subtitle": "",
+        "minister": "",
+        "canonicalSpeaker": null,
+        "speaker": null,
+        "title": "Some people have a favorite coffee shop... we have a church!",
+        "date": "December 4, 2026",
+        "publishedAt": "2026-12-04T13:00:21Z",
+        "duration": "0:14",
+        "description": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "summaryDescription": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "youtubeDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "youtubeVideoId": "D8KhePgDwFw",
+        "youtubeId": "D8KhePgDwFw",
+        "thumbnail": "https://i.ytimg.com/vi/D8KhePgDwFw/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/D8KhePgDwFw/maxresdefault.jpg",
+        "heroImage": "https://i.ytimg.com/vi/D8KhePgDwFw/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/D8KhePgDwFw?rel=0",
+        "externalUrl": "https://www.youtube.com/watch?v=D8KhePgDwFw",
+        "externalActionLabel": "Play on YouTube",
+        "playlistIds": [
+          "UU5k7VFwx3xZkBdGNWEDqMlQ",
+          "PLcSH72MREfco"
+        ],
+        "tags": [
+          "Latest Sermons",
+          "Shorts"
+        ],
+        "playlistTitle": "Latest Sermons",
+        "featured": false
+      },
+      {
         "id": "YbTnpGkYH4w",
         "mediaType": "video",
         "rawTitle": "Kindness | Produce Market | Ap. Earl Glisson",
@@ -1214,7 +1288,7 @@
           "Speaker | Ap. Earl Glisson"
         ],
         "playlistTitle": "Latest Sermons",
-        "featured": true
+        "featured": false
       },
       {
         "id": "_JMQCJCthQA",
@@ -21131,6 +21205,80 @@
     ],
     "sermons": [
       {
+        "id": "-5Nk9BhCuc0",
+        "mediaType": "video",
+        "rawTitle": "Church isn't Church without The Church!",
+        "mainTitle": "Church isn't Church without The Church!",
+        "subtitle": "",
+        "minister": "",
+        "canonicalSpeaker": null,
+        "speaker": null,
+        "title": "Church isn't Church without The Church!",
+        "date": "December 7, 2026",
+        "publishedAt": "2026-12-07T16:08:59Z",
+        "duration": "0:27",
+        "description": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "summaryDescription": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "youtubeDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "youtubeVideoId": "-5Nk9BhCuc0",
+        "youtubeId": "-5Nk9BhCuc0",
+        "thumbnail": "https://i.ytimg.com/vi/-5Nk9BhCuc0/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-5Nk9BhCuc0/maxresdefault.jpg",
+        "heroImage": "https://i.ytimg.com/vi/-5Nk9BhCuc0/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/-5Nk9BhCuc0?rel=0",
+        "externalUrl": "https://www.youtube.com/watch?v=-5Nk9BhCuc0",
+        "externalActionLabel": "Play on YouTube",
+        "playlistIds": [
+          "UU5k7VFwx3xZkBdGNWEDqMlQ",
+          "PLcSH72MREfco"
+        ],
+        "tags": [
+          "Latest Sermons",
+          "Shorts"
+        ],
+        "playlistTitle": "Latest Sermons",
+        "featured": true
+      },
+      {
+        "id": "D8KhePgDwFw",
+        "mediaType": "video",
+        "rawTitle": "Some people have a favorite coffee shop... we have a church!",
+        "mainTitle": "Some people have a favorite coffee shop... we have a church!",
+        "subtitle": "",
+        "minister": "",
+        "canonicalSpeaker": null,
+        "speaker": null,
+        "title": "Some people have a favorite coffee shop... we have a church!",
+        "date": "December 4, 2026",
+        "publishedAt": "2026-12-04T13:00:21Z",
+        "duration": "0:14",
+        "description": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "summaryDescription": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "youtubeDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "youtubeVideoId": "D8KhePgDwFw",
+        "youtubeId": "D8KhePgDwFw",
+        "thumbnail": "https://i.ytimg.com/vi/D8KhePgDwFw/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/D8KhePgDwFw/maxresdefault.jpg",
+        "heroImage": "https://i.ytimg.com/vi/D8KhePgDwFw/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/D8KhePgDwFw?rel=0",
+        "externalUrl": "https://www.youtube.com/watch?v=D8KhePgDwFw",
+        "externalActionLabel": "Play on YouTube",
+        "playlistIds": [
+          "UU5k7VFwx3xZkBdGNWEDqMlQ",
+          "PLcSH72MREfco"
+        ],
+        "tags": [
+          "Latest Sermons",
+          "Shorts"
+        ],
+        "playlistTitle": "Latest Sermons",
+        "featured": false
+      },
+      {
         "id": "YbTnpGkYH4w",
         "mediaType": "video",
         "rawTitle": "Kindness | Produce Market | Ap. Earl Glisson",
@@ -21168,7 +21316,7 @@
           "Speaker | Ap. Earl Glisson"
         ],
         "playlistTitle": "Latest Sermons",
-        "featured": true
+        "featured": false
       },
       {
         "id": "_JMQCJCthQA",
