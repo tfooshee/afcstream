@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T07:45:59.983Z",
+  "lastUpdated": "2026-12-11T08:22:54.339Z",
   "source": "youtube-rss-spotify-generated",
   "version": "1.1",
   "data": {
@@ -82,7 +82,7 @@
         "title": "Shorts",
         "description": "",
         "thumbnailUrl": "https://i.ytimg.com/vi/D8KhePgDwFw/maxresdefault.jpg",
-        "itemCount": 5,
+        "itemCount": 6,
         "publishedAt": "2026-11-30T20:57:15.892699196Z"
       },
       "PLE8hfdRd0QGs": {
@@ -1176,6 +1176,43 @@
     ],
     "latestSermons": [
       {
+        "id": "M0FvWckZXPk",
+        "mediaType": "video",
+        "rawTitle": "Worship goes beyond a song.",
+        "mainTitle": "Worship goes beyond a song.",
+        "subtitle": "",
+        "minister": "",
+        "canonicalSpeaker": null,
+        "speaker": null,
+        "title": "Worship goes beyond a song.",
+        "date": "December 9, 2026",
+        "publishedAt": "2026-12-09T13:00:25Z",
+        "duration": "0:28",
+        "description": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "summaryDescription": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "youtubeDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "youtubeVideoId": "M0FvWckZXPk",
+        "youtubeId": "M0FvWckZXPk",
+        "thumbnail": "https://i.ytimg.com/vi/M0FvWckZXPk/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/M0FvWckZXPk/maxresdefault.jpg",
+        "heroImage": "https://i.ytimg.com/vi/M0FvWckZXPk/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/M0FvWckZXPk?rel=0",
+        "externalUrl": "https://www.youtube.com/watch?v=M0FvWckZXPk",
+        "externalActionLabel": "Play on YouTube",
+        "playlistIds": [
+          "UU5k7VFwx3xZkBdGNWEDqMlQ",
+          "PLcSH72MREfco"
+        ],
+        "tags": [
+          "Latest Sermons",
+          "Shorts"
+        ],
+        "playlistTitle": "Latest Sermons",
+        "featured": true
+      },
+      {
         "id": "wcWPFHMMjuI",
         "mediaType": "video",
         "rawTitle": "Patience | Produce Market | Ap. Marci Glisson",
@@ -1213,7 +1250,7 @@
           "Speaker | Ap. Marci Glisson"
         ],
         "playlistTitle": "Latest Sermons",
-        "featured": true
+        "featured": false
       },
       {
         "id": "-5Nk9BhCuc0",
@@ -21248,6 +21285,43 @@
     ],
     "sermons": [
       {
+        "id": "M0FvWckZXPk",
+        "mediaType": "video",
+        "rawTitle": "Worship goes beyond a song.",
+        "mainTitle": "Worship goes beyond a song.",
+        "subtitle": "",
+        "minister": "",
+        "canonicalSpeaker": null,
+        "speaker": null,
+        "title": "Worship goes beyond a song.",
+        "date": "December 9, 2026",
+        "publishedAt": "2026-12-09T13:00:25Z",
+        "duration": "0:28",
+        "description": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "summaryDescription": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "youtubeDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "youtubeVideoId": "M0FvWckZXPk",
+        "youtubeId": "M0FvWckZXPk",
+        "thumbnail": "https://i.ytimg.com/vi/M0FvWckZXPk/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/M0FvWckZXPk/maxresdefault.jpg",
+        "heroImage": "https://i.ytimg.com/vi/M0FvWckZXPk/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/M0FvWckZXPk?rel=0",
+        "externalUrl": "https://www.youtube.com/watch?v=M0FvWckZXPk",
+        "externalActionLabel": "Play on YouTube",
+        "playlistIds": [
+          "UU5k7VFwx3xZkBdGNWEDqMlQ",
+          "PLcSH72MREfco"
+        ],
+        "tags": [
+          "Latest Sermons",
+          "Shorts"
+        ],
+        "playlistTitle": "Latest Sermons",
+        "featured": true
+      },
+      {
         "id": "wcWPFHMMjuI",
         "mediaType": "video",
         "rawTitle": "Patience | Produce Market | Ap. Marci Glisson",
@@ -21285,7 +21359,7 @@
           "Speaker | Ap. Marci Glisson"
         ],
         "playlistTitle": "Latest Sermons",
-        "featured": true
+        "featured": false
       },
       {
         "id": "-5Nk9BhCuc0",
@@ -38335,6 +38409,94 @@
       }
     ],
     "audioEpisodes": [
+      {
+        "id": "anchor-faith-church-podcast-af6c511f-7e48-45e5-b004-8f8000df0d6c",
+        "mediaType": "audio",
+        "title": "The God of Hope Part 2 | Overflowing with Expectation | Ap. Marci Glisson",
+        "mainTitle": "The God of Hope Part 2 | Overflowing with Expectation | Ap. Marci Glisson",
+        "host": "Anchor Faith Church Podcast",
+        "minister": "Anchor Faith Church Podcast",
+        "date": "December 10, 2026",
+        "publishedAt": "Thu, 10 Dec 2026 23:30:00 GMT",
+        "duration": "54:01",
+        "description": "Stay Connected With Us\nWebsite: anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: anchorfaith.com\n\nAnchor Faith Church Facebook: www.facebook.com/anchorfaith\n\nAnchor Faith Church Instagram: www.instagram.com/anchorfaith\n\nPastor Earl Glisson Facebook: www.facebook.com/earlwglisson\n\nPastor Earl Glisson Instagram: www.instagram.com/earlglisson",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: anchorfaith.com\n\nAnchor Faith Church Facebook: www.facebook.com/anchorfaith\n\nAnchor Faith Church Instagram: www.instagram.com/anchorfaith\n\nPastor Earl Glisson Facebook: www.facebook.com/earlwglisson\n\nPastor Earl Glisson Instagram: www.instagram.com/earlglisson",
+        "summaryDescription": "Stay Connected With Us\nWebsite: anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rssGuid": "af6c511f-7e48-45e5-b004-8f8000df0d6c",
+        "guid": "af6c511f-7e48-45e5-b004-8f8000df0d6c",
+        "enclosureUrl": "https://anchor.fm/s/128ece40/podcast/play/131104345/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F0ae3f604-f50a-280b-57cc-96bd6c433a5c.mp3",
+        "thumbnail": "https://i.scdn.co/image/ab6765630000ba8abd1c18cf2b84d6f3deb987ea",
+        "artworkUrl": "https://i.scdn.co/image/ab6765630000ba8abd1c18cf2b84d6f3deb987ea",
+        "episodeArtworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/3013488/3013488-1796931708801-d591ca9a99ec.jpg",
+        "podcastArtworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/3013488/3013488-1782995684800-84c230b79db71.jpg",
+        "sourceUrl": "https://anchor.fm/s/128ece40/podcast/rss",
+        "audioUrl": "https://anchor.fm/s/128ece40/podcast/play/131104345/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F0ae3f604-f50a-280b-57cc-96bd6c433a5c.mp3",
+        "externalUrl": "https://open.spotify.com/episode/4d2wXYYc1CpSiiqzigH1Sq",
+        "spotifyEpisodeId": "4d2wXYYc1CpSiiqzigH1Sq",
+        "spotifyEpisodeUrl": "https://open.spotify.com/episode/4d2wXYYc1CpSiiqzigH1Sq",
+        "spotifyUrl": "https://open.spotify.com/episode/4d2wXYYc1CpSiiqzigH1Sq",
+        "spotifyShowId": "7sMWiLwUHPAqHyxYBQp7Qx",
+        "showSpotifyUrl": "https://open.spotify.com/show/7sMWiLwUHPAqHyxYBQp7Qx",
+        "podcastId": "anchor-faith-church-podcast",
+        "podcastName": "Anchor Faith Church Podcast",
+        "tags": [
+          "Podcast",
+          "Anchor Faith Church Podcast"
+        ],
+        "localPodcastArtworkUrl": "./assets/podcast-artwork/anchor-faith-church.jpg",
+        "localPodcastArtworkWidth": 512,
+        "localPodcastArtworkHeight": 512,
+        "localPodcastArtworkType": "image/jpeg",
+        "spotifyMatchMethod": "exact-title",
+        "spotifyArtworkUrl": "https://i.scdn.co/image/ab6765630000ba8abd1c18cf2b84d6f3deb987ea",
+        "spotifyArtworkWidth": 640,
+        "spotifyArtworkHeight": 640
+      },
+      {
+        "id": "the-current-podcast-68a7d0ea-8be0-4498-8b94-363cd0517e38",
+        "mediaType": "audio",
+        "title": "Better Off Dead | P. Chase Glisson",
+        "mainTitle": "Better Off Dead | P. Chase Glisson",
+        "host": "The.Crnt Podcast",
+        "minister": "The.Crnt Podcast",
+        "date": "December 10, 2026",
+        "publishedAt": "Thu, 10 Dec 2026 15:29:04 GMT",
+        "duration": "41:21",
+        "description": "Temptation rarely reminds you of what sin costs you.\nLearn more about The Current:...",
+        "rawDescription": "Temptation rarely reminds you of what sin costs you.\n\n\nLearn more about The Current: https://anchorfaith.com/tclinks/",
+        "fullDescription": "Temptation rarely reminds you of what sin costs you.\n\n\nLearn more about The Current: https://anchorfaith.com/tclinks/",
+        "summaryDescription": "Temptation rarely reminds you of what sin costs you.\nLearn more about The Current:...",
+        "rssGuid": "68a7d0ea-8be0-4498-8b94-363cd0517e38",
+        "guid": "68a7d0ea-8be0-4498-8b94-363cd0517e38",
+        "enclosureUrl": "https://anchor.fm/s/f9eea9b8/podcast/play/131091340/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F07e507c7-4dbf-ab8a-47e1-380df7d491a4.mp3",
+        "thumbnail": "https://i.scdn.co/image/ab6765630000ba8af2d9214e53b44cccda76a866",
+        "artworkUrl": "https://i.scdn.co/image/ab6765630000ba8af2d9214e53b44cccda76a866",
+        "episodeArtworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41831678/41831678-1796915125987-3c16eb0a8022c8.jpg",
+        "podcastArtworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41831678/41831678-1736449271448-1b71638c40287.jpg",
+        "sourceUrl": "https://anchor.fm/s/f9eea9b8/podcast/rss",
+        "audioUrl": "https://anchor.fm/s/f9eea9b8/podcast/play/131091340/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F07e507c7-4dbf-ab8a-47e1-380df7d491a4.mp3",
+        "externalUrl": "https://open.spotify.com/episode/4jVxF5iW3LXiQzIbvwaLXj",
+        "spotifyEpisodeId": "4jVxF5iW3LXiQzIbvwaLXj",
+        "spotifyEpisodeUrl": "https://open.spotify.com/episode/4jVxF5iW3LXiQzIbvwaLXj",
+        "spotifyUrl": "https://open.spotify.com/episode/4jVxF5iW3LXiQzIbvwaLXj",
+        "spotifyShowId": "7xu0obdpJbYpFT62IohTkl",
+        "showSpotifyUrl": "https://open.spotify.com/show/7xu0obdpJbYpFT62IohTkl",
+        "podcastId": "the-current-podcast",
+        "podcastName": "The.Crnt Podcast",
+        "tags": [
+          "Podcast",
+          "The.Crnt Podcast"
+        ],
+        "localPodcastArtworkUrl": "./assets/podcast-artwork/the-crnt.jpg",
+        "localPodcastArtworkWidth": 512,
+        "localPodcastArtworkHeight": 512,
+        "localPodcastArtworkType": "image/jpeg",
+        "spotifyMatchMethod": "exact-title",
+        "spotifyArtworkUrl": "https://i.scdn.co/image/ab6765630000ba8af2d9214e53b44cccda76a866",
+        "spotifyArtworkWidth": 640,
+        "spotifyArtworkHeight": 640
+      },
       {
         "id": "anchor-faith-church-podcast-a32d86e3-d53d-4774-9295-088c528ea267",
         "mediaType": "audio",
