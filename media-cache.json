@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T08:22:54.339Z",
+  "lastUpdated": "2026-12-15T13:13:14.937Z",
   "source": "youtube-rss-spotify-generated",
   "version": "1.1",
   "data": {
@@ -83,7 +83,7 @@
         "description": "",
         "thumbnailUrl": "https://i.ytimg.com/vi/D8KhePgDwFw/maxresdefault.jpg",
         "itemCount": 6,
-        "publishedAt": "2026-11-30T20:57:15.892699196Z"
+        "publishedAt": "2026-11-30T20:57:15.892699Z"
       },
       "PLE8hfdRd0QGs": {
         "id": "PLE8hfdRd0QGs",
@@ -99,7 +99,7 @@
         "description": "",
         "thumbnailUrl": "https://i.ytimg.com/vi/wcWPFHMMjuI/maxresdefault.jpg",
         "itemCount": 7,
-        "publishedAt": "2026-11-03T21:12:58.736366035Z"
+        "publishedAt": "2026-11-03T21:12:58.736366Z"
       },
       "PLErPMTcXnvww": {
         "id": "PLErPMTcXnvww",
@@ -1176,6 +1176,80 @@
     ],
     "latestSermons": [
       {
+        "id": "UT2Z0L3dOq4",
+        "mediaType": "video",
+        "rawTitle": "The Blood has paid the full price!",
+        "mainTitle": "The Blood has paid the full price!",
+        "subtitle": "",
+        "minister": "",
+        "canonicalSpeaker": null,
+        "speaker": null,
+        "title": "The Blood has paid the full price!",
+        "date": "December 12, 2026",
+        "publishedAt": "2026-12-12T13:00:35Z",
+        "duration": "0:57",
+        "description": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "summaryDescription": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "youtubeDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "youtubeVideoId": "UT2Z0L3dOq4",
+        "youtubeId": "UT2Z0L3dOq4",
+        "thumbnail": "https://i.ytimg.com/vi/UT2Z0L3dOq4/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/UT2Z0L3dOq4/maxresdefault.jpg",
+        "heroImage": "https://i.ytimg.com/vi/UT2Z0L3dOq4/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/UT2Z0L3dOq4?rel=0",
+        "externalUrl": "https://www.youtube.com/watch?v=UT2Z0L3dOq4",
+        "externalActionLabel": "Play on YouTube",
+        "playlistIds": [
+          "UU5k7VFwx3xZkBdGNWEDqMlQ",
+          "PLcSH72MREfco"
+        ],
+        "tags": [
+          "Latest Sermons",
+          "Shorts"
+        ],
+        "playlistTitle": "Latest Sermons",
+        "featured": true
+      },
+      {
+        "id": "e1rQyLNQXxA",
+        "mediaType": "video",
+        "rawTitle": "CHURCH + YOU = EVERYTHING",
+        "mainTitle": "CHURCH + YOU = EVERYTHING",
+        "subtitle": "",
+        "minister": "",
+        "canonicalSpeaker": null,
+        "speaker": null,
+        "title": "CHURCH + YOU = EVERYTHING",
+        "date": "December 11, 2026",
+        "publishedAt": "2026-12-11T10:00:17Z",
+        "duration": "0:40",
+        "description": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "summaryDescription": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "youtubeDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "youtubeVideoId": "e1rQyLNQXxA",
+        "youtubeId": "e1rQyLNQXxA",
+        "thumbnail": "https://i.ytimg.com/vi/e1rQyLNQXxA/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/e1rQyLNQXxA/maxresdefault.jpg",
+        "heroImage": "https://i.ytimg.com/vi/e1rQyLNQXxA/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/e1rQyLNQXxA?rel=0",
+        "externalUrl": "https://www.youtube.com/watch?v=e1rQyLNQXxA",
+        "externalActionLabel": "Play on YouTube",
+        "playlistIds": [
+          "UU5k7VFwx3xZkBdGNWEDqMlQ",
+          "PLcSH72MREfco"
+        ],
+        "tags": [
+          "Latest Sermons",
+          "Shorts"
+        ],
+        "playlistTitle": "Latest Sermons",
+        "featured": false
+      },
+      {
         "id": "M0FvWckZXPk",
         "mediaType": "video",
         "rawTitle": "Worship goes beyond a song.",
@@ -1210,7 +1284,7 @@
           "Shorts"
         ],
         "playlistTitle": "Latest Sermons",
-        "featured": true
+        "featured": false
       },
       {
         "id": "wcWPFHMMjuI",
@@ -21285,6 +21359,80 @@
     ],
     "sermons": [
       {
+        "id": "UT2Z0L3dOq4",
+        "mediaType": "video",
+        "rawTitle": "The Blood has paid the full price!",
+        "mainTitle": "The Blood has paid the full price!",
+        "subtitle": "",
+        "minister": "",
+        "canonicalSpeaker": null,
+        "speaker": null,
+        "title": "The Blood has paid the full price!",
+        "date": "December 12, 2026",
+        "publishedAt": "2026-12-12T13:00:35Z",
+        "duration": "0:57",
+        "description": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "summaryDescription": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "youtubeDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "youtubeVideoId": "UT2Z0L3dOq4",
+        "youtubeId": "UT2Z0L3dOq4",
+        "thumbnail": "https://i.ytimg.com/vi/UT2Z0L3dOq4/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/UT2Z0L3dOq4/maxresdefault.jpg",
+        "heroImage": "https://i.ytimg.com/vi/UT2Z0L3dOq4/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/UT2Z0L3dOq4?rel=0",
+        "externalUrl": "https://www.youtube.com/watch?v=UT2Z0L3dOq4",
+        "externalActionLabel": "Play on YouTube",
+        "playlistIds": [
+          "UU5k7VFwx3xZkBdGNWEDqMlQ",
+          "PLcSH72MREfco"
+        ],
+        "tags": [
+          "Latest Sermons",
+          "Shorts"
+        ],
+        "playlistTitle": "Latest Sermons",
+        "featured": true
+      },
+      {
+        "id": "e1rQyLNQXxA",
+        "mediaType": "video",
+        "rawTitle": "CHURCH + YOU = EVERYTHING",
+        "mainTitle": "CHURCH + YOU = EVERYTHING",
+        "subtitle": "",
+        "minister": "",
+        "canonicalSpeaker": null,
+        "speaker": null,
+        "title": "CHURCH + YOU = EVERYTHING",
+        "date": "December 11, 2026",
+        "publishedAt": "2026-12-11T10:00:17Z",
+        "duration": "0:40",
+        "description": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "summaryDescription": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "youtubeDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "youtubeVideoId": "e1rQyLNQXxA",
+        "youtubeId": "e1rQyLNQXxA",
+        "thumbnail": "https://i.ytimg.com/vi/e1rQyLNQXxA/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/e1rQyLNQXxA/maxresdefault.jpg",
+        "heroImage": "https://i.ytimg.com/vi/e1rQyLNQXxA/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/e1rQyLNQXxA?rel=0",
+        "externalUrl": "https://www.youtube.com/watch?v=e1rQyLNQXxA",
+        "externalActionLabel": "Play on YouTube",
+        "playlistIds": [
+          "UU5k7VFwx3xZkBdGNWEDqMlQ",
+          "PLcSH72MREfco"
+        ],
+        "tags": [
+          "Latest Sermons",
+          "Shorts"
+        ],
+        "playlistTitle": "Latest Sermons",
+        "featured": false
+      },
+      {
         "id": "M0FvWckZXPk",
         "mediaType": "video",
         "rawTitle": "Worship goes beyond a song.",
@@ -21319,7 +21467,7 @@
           "Shorts"
         ],
         "playlistTitle": "Latest Sermons",
-        "featured": true
+        "featured": false
       },
       {
         "id": "wcWPFHMMjuI",
@@ -38409,6 +38557,50 @@
       }
     ],
     "audioEpisodes": [
+      {
+        "id": "anchor-faith-church-podcast-f4a61228-db83-4f75-ba00-6b97087ccaf5",
+        "mediaType": "audio",
+        "title": "Peace | Produce Market | Ap. Marci Glisson",
+        "mainTitle": "Peace | Produce Market | Ap. Marci Glisson",
+        "host": "Anchor Faith Church Podcast",
+        "minister": "Anchor Faith Church Podcast",
+        "date": "December 14, 2026",
+        "publishedAt": "Mon, 14 Dec 2026 23:30:00 GMT",
+        "duration": "1:06:05",
+        "description": "Stay Connected With Us\nWebsite: anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: anchorfaith.com\n\nAnchor Faith Church Facebook: www.facebook.com/anchorfaith\n\nAnchor Faith Church Instagram: www.instagram.com/anchorfaith\n\nPastor Earl Glisson Facebook: www.facebook.com/earlwglisson\n\nPastor Earl Glisson Instagram: www.instagram.com/earlglisson",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: anchorfaith.com\n\nAnchor Faith Church Facebook: www.facebook.com/anchorfaith\n\nAnchor Faith Church Instagram: www.instagram.com/anchorfaith\n\nPastor Earl Glisson Facebook: www.facebook.com/earlwglisson\n\nPastor Earl Glisson Instagram: www.instagram.com/earlglisson",
+        "summaryDescription": "Stay Connected With Us\nWebsite: anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rssGuid": "f4a61228-db83-4f75-ba00-6b97087ccaf5",
+        "guid": "f4a61228-db83-4f75-ba00-6b97087ccaf5",
+        "enclosureUrl": "https://anchor.fm/s/128ece40/podcast/play/131390757/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F23444343-6d3f-a4b6-0c56-c375875eefce.mp3",
+        "thumbnail": "https://i.scdn.co/image/ab6765630000ba8a951b2c939316b60938e4054d",
+        "artworkUrl": "https://i.scdn.co/image/ab6765630000ba8a951b2c939316b60938e4054d",
+        "episodeArtworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/3013488/3013488-1797276617423-33e7d3c9329e68.jpg",
+        "podcastArtworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/3013488/3013488-1782995684800-84c230b79db71.jpg",
+        "sourceUrl": "https://anchor.fm/s/128ece40/podcast/rss",
+        "audioUrl": "https://anchor.fm/s/128ece40/podcast/play/131390757/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F23444343-6d3f-a4b6-0c56-c375875eefce.mp3",
+        "externalUrl": "https://open.spotify.com/episode/0bLKs1duObC8QFRBzgYRpr",
+        "spotifyEpisodeId": "0bLKs1duObC8QFRBzgYRpr",
+        "spotifyEpisodeUrl": "https://open.spotify.com/episode/0bLKs1duObC8QFRBzgYRpr",
+        "spotifyUrl": "https://open.spotify.com/episode/0bLKs1duObC8QFRBzgYRpr",
+        "spotifyShowId": "7sMWiLwUHPAqHyxYBQp7Qx",
+        "showSpotifyUrl": "https://open.spotify.com/show/7sMWiLwUHPAqHyxYBQp7Qx",
+        "podcastId": "anchor-faith-church-podcast",
+        "podcastName": "Anchor Faith Church Podcast",
+        "tags": [
+          "Podcast",
+          "Anchor Faith Church Podcast"
+        ],
+        "localPodcastArtworkUrl": "./assets/podcast-artwork/anchor-faith-church.jpg",
+        "localPodcastArtworkWidth": 512,
+        "localPodcastArtworkHeight": 512,
+        "localPodcastArtworkType": "image/jpeg",
+        "spotifyMatchMethod": "exact-title",
+        "spotifyArtworkUrl": "https://i.scdn.co/image/ab6765630000ba8a951b2c939316b60938e4054d",
+        "spotifyArtworkWidth": 640,
+        "spotifyArtworkHeight": 640
+      },
       {
         "id": "anchor-faith-church-podcast-af6c511f-7e48-45e5-b004-8f8000df0d6c",
         "mediaType": "audio",
