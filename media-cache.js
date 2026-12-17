@@ -1,6 +1,6 @@
 (function () {
   window.AnchorFaithMediaCache = {
-  "lastUpdated": "2026-12-16T10:14:25.971Z",
+  "lastUpdated": "2026-12-17T22:43:13.474Z",
   "source": "youtube-rss-spotify-generated",
   "version": "1.1",
   "data": {
@@ -100,7 +100,7 @@
         "description": "",
         "thumbnailUrl": "https://i.ytimg.com/vi/OOchIfT6rco/maxresdefault.jpg",
         "itemCount": 8,
-        "publishedAt": "2026-11-03T21:12:58.736366035Z"
+        "publishedAt": "2026-11-03T21:12:58.736366Z"
       },
       "PLErPMTcXnvww": {
         "id": "PLErPMTcXnvww",
