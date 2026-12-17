@@ -1144,7 +1144,10 @@ async function fetchSpotifyShowEpisodes(showId, token) {
   let url = `https://api.spotify.com/v1/shows/${showId}/episodes?limit=50&market=US`;
   while (url) {
     const data = await fetchJson(url, `Spotify show ${showId}`, { headers: { Authorization: `Bearer ${token}` } });
-    episodes.push(...(data.items || []));
+    // Spotify can return null entries in an episode page.
+    // Filter at the boundary so ID lookups and title matching can use the same list.
+    const items = Array.isArray(data.items) ? data.items : [];
+    episodes.push(...items.filter((item) => typeof item?.id === "string" && item.id && typeof item.name === "string"));
     url = data.next || "";
   }
   return episodes;

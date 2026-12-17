@@ -182,3 +182,43 @@ test("a Kingdom First Business Alliance RSS failure rejects the complete podcast
     /Required podcast RSS refresh failed.*Kingdom First Business Alliance Podcast.*HTTP 503 Service Unavailable/
   );
 });
+
+test("podcast refresh skips null Spotify results without losing matches or RSS fallback", async (t) => {
+  const originalFetch = globalThis.fetch;
+  const originalToken = process.env.SPOTIFY_ACCESS_TOKEN;
+  const episodeId = "0123456789abcdefghijkl";
+  process.env.SPOTIFY_ACCESS_TOKEN = "fixture-token";
+  t.after(() => {
+    globalThis.fetch = originalFetch;
+    if (originalToken === undefined) delete process.env.SPOTIFY_ACCESS_TOKEN;
+    else process.env.SPOTIFY_ACCESS_TOKEN = originalToken;
+  });
+
+  globalThis.fetch = async (url) => {
+    if (url.startsWith("https://api.spotify.com/")) {
+      return {
+        ok: true,
+        json: async () => ({
+          items: [null, { id: "not-an-episode" }, { id: episodeId, name: "Newest episode" }],
+        }),
+      };
+    }
+    assert.match(url, /^https:\/\/anchor\.fm\/s\//);
+    return {
+      ok: true,
+      status: 200,
+      url,
+      headers: new Headers({ "content-type": "application/rss+xml; charset=utf-8" }),
+      text: async () => podcastRss(),
+    };
+  };
+
+  const { audioEpisodes } = await buildPodcastCache();
+  const episodes = audioEpisodes.filter((episode) => episode.podcastId === "anchor-faith-church-podcast");
+  const newest = episodes.find((episode) => episode.title === "Newest episode");
+  const older = episodes.find((episode) => episode.title === "Older episode");
+  assert.equal(newest.spotifyEpisodeId, episodeId);
+  assert.equal(newest.spotifyMatchMethod, "exact-title");
+  assert.equal(older.spotifyEpisodeId, "");
+  assert.equal(older.audioUrl, "https://example.test/older.mp3");
+});
