@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T22:43:13.474Z",
+  "lastUpdated": "2026-12-21T23:29:25.035Z",
   "source": "youtube-rss-spotify-generated",
   "version": "1.1",
   "data": {
@@ -98,8 +98,8 @@
         "title": "Series | Produce Market",
         "description": "",
         "thumbnailUrl": "https://i.ytimg.com/vi/OOchIfT6rco/maxresdefault.jpg",
-        "itemCount": 8,
-        "publishedAt": "2026-11-03T21:12:58.736366Z"
+        "itemCount": 9,
+        "publishedAt": "2026-11-03T21:12:58.736366035Z"
       },
       "PLErPMTcXnvww": {
         "id": "PLErPMTcXnvww",
@@ -226,7 +226,7 @@
         "title": "Speaker | Ap. Marci Glisson",
         "description": "",
         "thumbnailUrl": "https://i.ytimg.com/vi/OOchIfT6rco/maxresdefault.jpg",
-        "itemCount": 38,
+        "itemCount": 39,
         "publishedAt": "2026-07-06T13:41:22.522573Z"
       },
       "PLMBRtLWv06Ag": {
@@ -578,7 +578,7 @@
         "title": "Latest Sermons",
         "description": "",
         "thumbnailUrl": "https://i.ytimg.com/vi/OOchIfT6rco/maxresdefault.jpg",
-        "itemCount": 435,
+        "itemCount": 436,
         "publishedAt": "2019-03-06T15:36:23.175978Z"
       }
     },
@@ -38641,6 +38641,50 @@
       }
     ],
     "audioEpisodes": [
+      {
+        "id": "anchor-faith-church-podcast-33220ce8-218b-4af7-b19c-a63ea76ac41b",
+        "mediaType": "audio",
+        "title": "Carriers of God's Promises | Ap. Marci Glisson",
+        "mainTitle": "Carriers of God's Promises | Ap. Marci Glisson",
+        "host": "Anchor Faith Church Podcast",
+        "minister": "Anchor Faith Church Podcast",
+        "date": "December 17, 2026",
+        "publishedAt": "Thu, 17 Dec 2026 23:30:00 GMT",
+        "duration": "53:39",
+        "description": "Stay Connected With Us\nWebsite: anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: anchorfaith.com\n\nAnchor Faith Church Facebook: www.facebook.com/anchorfaith\n\nAnchor Faith Church Instagram: www.instagram.com/anchorfaith\n\nPastor Earl Glisson Facebook: www.facebook.com/earlwglisson\n\nPastor Earl Glisson Instagram: www.instagram.com/earlglisson",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: anchorfaith.com\n\nAnchor Faith Church Facebook: www.facebook.com/anchorfaith\n\nAnchor Faith Church Instagram: www.instagram.com/anchorfaith\n\nPastor Earl Glisson Facebook: www.facebook.com/earlwglisson\n\nPastor Earl Glisson Instagram: www.instagram.com/earlglisson",
+        "summaryDescription": "Stay Connected With Us\nWebsite: anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rssGuid": "33220ce8-218b-4af7-b19c-a63ea76ac41b",
+        "guid": "33220ce8-218b-4af7-b19c-a63ea76ac41b",
+        "enclosureUrl": "https://anchor.fm/s/128ece40/podcast/play/131626669/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fbda1a6bb-ed3e-82a5-3e00-cf2a49716322.mp3",
+        "thumbnail": "https://i.scdn.co/image/ab6765630000ba8afb3ba44d7db54d19bae94329",
+        "artworkUrl": "https://i.scdn.co/image/ab6765630000ba8afb3ba44d7db54d19bae94329",
+        "episodeArtworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/3013488/3013488-1797525681967-578914578b587.jpg",
+        "podcastArtworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/3013488/3013488-1782995684800-84c230b79db71.jpg",
+        "sourceUrl": "https://anchor.fm/s/128ece40/podcast/rss",
+        "audioUrl": "https://anchor.fm/s/128ece40/podcast/play/131626669/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fbda1a6bb-ed3e-82a5-3e00-cf2a49716322.mp3",
+        "externalUrl": "https://open.spotify.com/episode/1uIPbgnOjqRdJ3FBPDdISL",
+        "spotifyEpisodeId": "1uIPbgnOjqRdJ3FBPDdISL",
+        "spotifyEpisodeUrl": "https://open.spotify.com/episode/1uIPbgnOjqRdJ3FBPDdISL",
+        "spotifyUrl": "https://open.spotify.com/episode/1uIPbgnOjqRdJ3FBPDdISL",
+        "spotifyShowId": "7sMWiLwUHPAqHyxYBQp7Qx",
+        "showSpotifyUrl": "https://open.spotify.com/show/7sMWiLwUHPAqHyxYBQp7Qx",
+        "podcastId": "anchor-faith-church-podcast",
+        "podcastName": "Anchor Faith Church Podcast",
+        "tags": [
+          "Podcast",
+          "Anchor Faith Church Podcast"
+        ],
+        "localPodcastArtworkUrl": "./assets/podcast-artwork/anchor-faith-church.jpg",
+        "localPodcastArtworkWidth": 512,
+        "localPodcastArtworkHeight": 512,
+        "localPodcastArtworkType": "image/jpeg",
+        "spotifyMatchMethod": "exact-title",
+        "spotifyArtworkUrl": "https://i.scdn.co/image/ab6765630000ba8afb3ba44d7db54d19bae94329",
+        "spotifyArtworkWidth": 640,
+        "spotifyArtworkHeight": 640
+      },
       {
         "id": "anchor-faith-church-podcast-f4a61228-db83-4f75-ba00-6b97087ccaf5",
         "mediaType": "audio",
