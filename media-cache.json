@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T23:29:25.035Z",
+  "lastUpdated": "2026-12-23T03:27:36.736Z",
   "source": "youtube-rss-spotify-generated",
   "version": "1.1",
   "data": {
@@ -97,7 +97,7 @@
         "id": "PLbWBXABSizbQ",
         "title": "Series | Produce Market",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/OOchIfT6rco/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fgwfgrb43w4/maxresdefault.jpg",
         "itemCount": 9,
         "publishedAt": "2026-11-03T21:12:58.736366035Z"
       },
@@ -225,7 +225,7 @@
         "id": "PLSSC9g7gvoYU",
         "title": "Speaker | Ap. Marci Glisson",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/OOchIfT6rco/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fgwfgrb43w4/maxresdefault.jpg",
         "itemCount": 39,
         "publishedAt": "2026-07-06T13:41:22.522573Z"
       },
@@ -577,7 +577,7 @@
         "id": "PL_b7G2GPm-jAEImVbxURY3m2XBeuxYv_3",
         "title": "Latest Sermons",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/OOchIfT6rco/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fgwfgrb43w4/maxresdefault.jpg",
         "itemCount": 436,
         "publishedAt": "2019-03-06T15:36:23.175978Z"
       }
@@ -616,7 +616,7 @@
         "title": "Series | Produce Market",
         "subtitle": "",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/OOchIfT6rco/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fgwfgrb43w4/maxresdefault.jpg",
         "mediaType": "video",
         "playlistId": "PLbWBXABSizbQ"
       },
@@ -773,7 +773,7 @@
         "title": "Speaker | Ap. Marci Glisson",
         "subtitle": "",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/OOchIfT6rco/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fgwfgrb43w4/maxresdefault.jpg",
         "mediaType": "video",
         "playlistId": "PLSSC9g7gvoYU"
       },
@@ -1169,12 +1169,52 @@
         "title": "Latest Sermons",
         "subtitle": "",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/OOchIfT6rco/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fgwfgrb43w4/maxresdefault.jpg",
         "mediaType": "video",
         "playlistId": "PL_b7G2GPm-jAEImVbxURY3m2XBeuxYv_3"
       }
     ],
     "latestSermons": [
+      {
+        "id": "fgwfgrb43w4",
+        "mediaType": "video",
+        "rawTitle": "Joy | Produce Market | Ap. Marci Glisson",
+        "mainTitle": "Joy",
+        "subtitle": "Produce Market",
+        "minister": "Ap. Marci Glisson",
+        "canonicalSpeaker": "Ap. Marci Glisson",
+        "speaker": "Ap. Marci Glisson",
+        "title": "Joy",
+        "date": "December 22, 2026",
+        "publishedAt": "2026-12-22T23:30:29Z",
+        "duration": "1:10:23",
+        "description": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "summaryDescription": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "youtubeDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "youtubeVideoId": "fgwfgrb43w4",
+        "youtubeId": "fgwfgrb43w4",
+        "thumbnail": "https://i.ytimg.com/vi/fgwfgrb43w4/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fgwfgrb43w4/maxresdefault.jpg",
+        "heroImage": "https://i.ytimg.com/vi/fgwfgrb43w4/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/fgwfgrb43w4?rel=0",
+        "externalUrl": "https://www.youtube.com/watch?v=fgwfgrb43w4",
+        "externalActionLabel": "Play on YouTube",
+        "playlistIds": [
+          "UU5k7VFwx3xZkBdGNWEDqMlQ",
+          "PLbWBXABSizbQ",
+          "PLSSC9g7gvoYU",
+          "PL_b7G2GPm-jAEImVbxURY3m2XBeuxYv_3"
+        ],
+        "tags": [
+          "Latest Sermons",
+          "Series | Produce Market",
+          "Speaker | Ap. Marci Glisson"
+        ],
+        "playlistTitle": "Latest Sermons",
+        "featured": true
+      },
       {
         "id": "OOchIfT6rco",
         "mediaType": "video",
@@ -1213,7 +1253,7 @@
           "Speaker | Ap. Marci Glisson"
         ],
         "playlistTitle": "Latest Sermons",
-        "featured": true
+        "featured": false
       },
       {
         "id": "UT2Z0L3dOq4",
@@ -19320,8 +19360,9 @@
         "playlistId": "PLbWBXABSizbQ",
         "rawCollectionTitle": "Series | Produce Market",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/OOchIfT6rco/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fgwfgrb43w4/maxresdefault.jpg",
         "itemIds": [
+          "fgwfgrb43w4",
           "OOchIfT6rco",
           "wcWPFHMMjuI",
           "YbTnpGkYH4w",
@@ -19708,10 +19749,11 @@
         "playlistId": "PLSSC9g7gvoYU",
         "rawCollectionTitle": "Speaker | Ap. Marci Glisson",
         "priority": 90,
-        "newestVideoPublishedAt": "2026-12-15T23:30:28Z",
+        "newestVideoPublishedAt": "2026-12-22T23:30:29Z",
         "description": "",
-        "thumbnailUrl": "https://i.ytimg.com/vi/OOchIfT6rco/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fgwfgrb43w4/maxresdefault.jpg",
         "itemIds": [
+          "fgwfgrb43w4",
           "OOchIfT6rco",
           "wcWPFHMMjuI",
           "Zk1VuV4DXzY",
@@ -20687,8 +20729,9 @@
           "playlistId": "PLbWBXABSizbQ",
           "rawCollectionTitle": "Series | Produce Market",
           "description": "",
-          "thumbnailUrl": "https://i.ytimg.com/vi/OOchIfT6rco/maxresdefault.jpg",
+          "thumbnailUrl": "https://i.ytimg.com/vi/fgwfgrb43w4/maxresdefault.jpg",
           "itemIds": [
+            "fgwfgrb43w4",
             "OOchIfT6rco",
             "wcWPFHMMjuI",
             "YbTnpGkYH4w",
@@ -21075,10 +21118,11 @@
           "playlistId": "PLSSC9g7gvoYU",
           "rawCollectionTitle": "Speaker | Ap. Marci Glisson",
           "priority": 90,
-          "newestVideoPublishedAt": "2026-12-15T23:30:28Z",
+          "newestVideoPublishedAt": "2026-12-22T23:30:29Z",
           "description": "",
-          "thumbnailUrl": "https://i.ytimg.com/vi/OOchIfT6rco/maxresdefault.jpg",
+          "thumbnailUrl": "https://i.ytimg.com/vi/fgwfgrb43w4/maxresdefault.jpg",
           "itemIds": [
+            "fgwfgrb43w4",
             "OOchIfT6rco",
             "wcWPFHMMjuI",
             "Zk1VuV4DXzY",
@@ -21403,6 +21447,46 @@
     ],
     "sermons": [
       {
+        "id": "fgwfgrb43w4",
+        "mediaType": "video",
+        "rawTitle": "Joy | Produce Market | Ap. Marci Glisson",
+        "mainTitle": "Joy",
+        "subtitle": "Produce Market",
+        "minister": "Ap. Marci Glisson",
+        "canonicalSpeaker": "Ap. Marci Glisson",
+        "speaker": "Ap. Marci Glisson",
+        "title": "Joy",
+        "date": "December 22, 2026",
+        "publishedAt": "2026-12-22T23:30:29Z",
+        "duration": "1:10:23",
+        "description": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "summaryDescription": "Stay Connected With Us\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "youtubeDescription": "Stay Connected With Us\n\nWebsite: http://anchorfaith.com\nAnchor Faith Church Facebook: https://www.facebook.com/anchorfaith/\nAnchor Faith Church Instagram:https://www.instagram.com/anchorfaith\nPastor Earl Glisson Facebook: https://www.facebook.com/earlwglisson/\nPastor Earl Glisson Instagram: https://www.instagram.com/earlglisson/",
+        "youtubeVideoId": "fgwfgrb43w4",
+        "youtubeId": "fgwfgrb43w4",
+        "thumbnail": "https://i.ytimg.com/vi/fgwfgrb43w4/maxresdefault.jpg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fgwfgrb43w4/maxresdefault.jpg",
+        "heroImage": "https://i.ytimg.com/vi/fgwfgrb43w4/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/fgwfgrb43w4?rel=0",
+        "externalUrl": "https://www.youtube.com/watch?v=fgwfgrb43w4",
+        "externalActionLabel": "Play on YouTube",
+        "playlistIds": [
+          "UU5k7VFwx3xZkBdGNWEDqMlQ",
+          "PLbWBXABSizbQ",
+          "PLSSC9g7gvoYU",
+          "PL_b7G2GPm-jAEImVbxURY3m2XBeuxYv_3"
+        ],
+        "tags": [
+          "Latest Sermons",
+          "Series | Produce Market",
+          "Speaker | Ap. Marci Glisson"
+        ],
+        "playlistTitle": "Latest Sermons",
+        "featured": true
+      },
+      {
         "id": "OOchIfT6rco",
         "mediaType": "video",
         "rawTitle": "Peace | Produce Market | Ap. Marci Glisson",
@@ -21440,7 +21524,7 @@
           "Speaker | Ap. Marci Glisson"
         ],
         "playlistTitle": "Latest Sermons",
-        "featured": true
+        "featured": false
       },
       {
         "id": "UT2Z0L3dOq4",
@@ -38641,6 +38725,50 @@
       }
     ],
     "audioEpisodes": [
+      {
+        "id": "anchor-faith-church-podcast-f0032489-d6fb-46ff-bf5c-1e271b377764",
+        "mediaType": "audio",
+        "title": "Joy | Produce Market | Ap. Marci Glisson",
+        "mainTitle": "Joy | Produce Market | Ap. Marci Glisson",
+        "host": "Anchor Faith Church Podcast",
+        "minister": "Anchor Faith Church Podcast",
+        "date": "December 21, 2026",
+        "publishedAt": "Mon, 21 Dec 2026 23:30:00 GMT",
+        "duration": "1:10:23",
+        "description": "Stay Connected With Us\nWebsite: anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rawDescription": "Stay Connected With Us\n\nWebsite: anchorfaith.com\n\nAnchor Faith Church Facebook: www.facebook.com/anchorfaith\n\nAnchor Faith Church Instagram: www.instagram.com/anchorfaith\n\nPastor Earl Glisson Facebook: www.facebook.com/earlwglisson\n\nPastor Earl Glisson Instagram: www.instagram.com/earlglisson",
+        "fullDescription": "Stay Connected With Us\n\nWebsite: anchorfaith.com\n\nAnchor Faith Church Facebook: www.facebook.com/anchorfaith\n\nAnchor Faith Church Instagram: www.instagram.com/anchorfaith\n\nPastor Earl Glisson Facebook: www.facebook.com/earlwglisson\n\nPastor Earl Glisson Instagram: www.instagram.com/earlglisson",
+        "summaryDescription": "Stay Connected With Us\nWebsite: anchorfaith.com\nAnchor Faith Church Facebook:...",
+        "rssGuid": "f0032489-d6fb-46ff-bf5c-1e271b377764",
+        "guid": "f0032489-d6fb-46ff-bf5c-1e271b377764",
+        "enclosureUrl": "https://anchor.fm/s/128ece40/podcast/play/131924539/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F1b85113b-6dbf-804a-31b9-b1e31784fbc8.mp3",
+        "thumbnail": "https://i.scdn.co/image/ab6765630000ba8a259900eee6462c2db5444eba",
+        "artworkUrl": "https://i.scdn.co/image/ab6765630000ba8a259900eee6462c2db5444eba",
+        "episodeArtworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/3013488/3013488-1797872536281-0f94acacb3b16.jpg",
+        "podcastArtworkUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/3013488/3013488-1782995684800-84c230b79db71.jpg",
+        "sourceUrl": "https://anchor.fm/s/128ece40/podcast/rss",
+        "audioUrl": "https://anchor.fm/s/128ece40/podcast/play/131924539/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F1b85113b-6dbf-804a-31b9-b1e31784fbc8.mp3",
+        "externalUrl": "https://open.spotify.com/episode/4txps3goQz4msopQ1nxiG1",
+        "spotifyEpisodeId": "4txps3goQz4msopQ1nxiG1",
+        "spotifyEpisodeUrl": "https://open.spotify.com/episode/4txps3goQz4msopQ1nxiG1",
+        "spotifyUrl": "https://open.spotify.com/episode/4txps3goQz4msopQ1nxiG1",
+        "spotifyShowId": "7sMWiLwUHPAqHyxYBQp7Qx",
+        "showSpotifyUrl": "https://open.spotify.com/show/7sMWiLwUHPAqHyxYBQp7Qx",
+        "podcastId": "anchor-faith-church-podcast",
+        "podcastName": "Anchor Faith Church Podcast",
+        "tags": [
+          "Podcast",
+          "Anchor Faith Church Podcast"
+        ],
+        "localPodcastArtworkUrl": "./assets/podcast-artwork/anchor-faith-church.jpg",
+        "localPodcastArtworkWidth": 512,
+        "localPodcastArtworkHeight": 512,
+        "localPodcastArtworkType": "image/jpeg",
+        "spotifyMatchMethod": "exact-title",
+        "spotifyArtworkUrl": "https://i.scdn.co/image/ab6765630000ba8a259900eee6462c2db5444eba",
+        "spotifyArtworkWidth": 640,
+        "spotifyArtworkHeight": 640
+      },
       {
         "id": "anchor-faith-church-podcast-33220ce8-218b-4af7-b19c-a63ea76ac41b",
         "mediaType": "audio",
